@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Register | The Nocturnal Boutique</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700;800;900&amp;family=Inter:wght@400;500;600&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#2d1600",
+                        "on-primary-container": "#eed9ff",
+                        "tertiary-fixed-dim": "#ffb873",
+                        "on-primary-fixed": "#2c0051",
+                        "secondary-fixed-dim": "#dcb8ff",
+                        "primary-container": "#8a2be2",
+                        "on-secondary": "#43196d",
+                        "surface": "#131313",
+                        "tertiary-container": "#935400",
+                        "background": "#131313",
+                        "surface-container-highest": "#353534",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-background": "#e5e2e1",
+                        "surface-container": "#201f1f",
+                        "on-secondary-container": "#d2a6ff",
+                        "outline": "#988ca0",
+                        "surface-container-low": "#1c1b1b",
+                        "inverse-primary": "#8422dc",
+                        "inverse-on-surface": "#313030",
+                        "on-error-container": "#ffdad6",
+                        "surface-bright": "#3a3939",
+                        "secondary-container": "#5d3587",
+                        "primary-fixed-dim": "#dcb8ff",
+                        "error-container": "#93000a",
+                        "on-tertiary": "#4b2800",
+                        "secondary-fixed": "#efdbff",
+                        "on-surface-variant": "#cfc2d7",
+                        "surface-variant": "#353534",
+                        "surface-container-high": "#2a2a2a",
+                        "primary-fixed": "#efdbff",
+                        "surface-tint": "#dcb8ff",
+                        "primary": "#dcb8ff",
+                        "on-surface": "#e5e2e1",
+                        "on-primary-fixed-variant": "#6700b5",
+                        "tertiary-fixed": "#ffdcbf",
+                        "secondary": "#dcb8ff",
+                        "on-secondary-fixed-variant": "#5b3385",
+                        "surface-dim": "#131313",
+                        "on-error": "#690005",
+                        "on-tertiary-fixed-variant": "#6a3b00",
+                        "outline-variant": "#4c4354",
+                        "on-primary": "#480081",
+                        "inverse-surface": "#e5e2e1",
+                        "error": "#ffb4ab",
+                        "on-tertiary-container": "#ffdaba",
+                        "tertiary": "#ffb873",
+                        "on-secondary-fixed": "#2c0051"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Epilogue", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"],
+                        "montserrat": ["Montserrat", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(58, 57, 57, 0.1);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .editorial-gradient {
+            background: linear-gradient(180deg, #131313 0%, rgba(19, 19, 19, 0) 100%);
+        }
+        .glow-button {
+            box-shadow: 0px 24px 48px -12px rgba(138, 43, 226, 0.4);
+        }
+        .inner-glow {
+            box-shadow: inset 0px 1px 0px 0px rgba(220, 184, 255, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container min-h-screen overflow-x-hidden">
+<!-- Top AppBar (JSON Prediction) -->
+<header class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center w-full px-6 h-16 bg-[#131313] dark:bg-[#131313] no-border bg-gradient-to-b from-[#131313] to-transparent">
+<div class="flex items-center gap-4">
+<button class="text-violet-600 dark:text-violet-500 active:scale-95 duration-200">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+</div>
+<div class="text-xl font-black text-zinc-100 tracking-tighter font-headline">
+            Editorial Noir
+        </div>
+<div class="w-10"></div> <!-- Spacer for symmetry -->
+</header>
+<main class="grid lg:grid-cols-2 min-h-screen">
+<!-- Left: Branding & Visuals (Asymmetric Layout) -->
+<section class="hidden lg:relative lg:flex flex-col justify-end p-12 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="High-fashion editorial portrait" class="w-full h-full object-cover" data-alt="Avant-garde fashion editorial photography with dramatic high-contrast lighting and deep violet shadows against a dark minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1maQLJJuQcvG7vtXdnRL3S1qsTBRp2R727yCpKn5_yLRWhaBJ7-qf4X07BAXvUKkXO6qkaKsRSmRz5pYa2aNC5d7X-LesXvvEIODCT_Cjk6T_Drv2m2m2YSmh9cKN74FzRhawunIGN7hXgeLhr2ll7HfbcCGbPn8Ev5nF-wGiT8wJCUwzeUi3KAit19KdBeKSGYNDZWpOK2ggRCO-LXH3YQ31Y2mAvSs9bx93Ub9zPZnobfix336sOvIMi2Bhsv-ERjnQZsmki40"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-surface/20 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-xl">
+<span class="inline-block text-primary font-headline font-bold text-xs uppercase tracking-[0.4em] mb-4">The Nocturnal Boutique</span>
+<h1 class="font-headline font-black text-6xl leading-none tracking-tighter text-on-background mb-6">
+                    CURATED <br/>BY THE <br/><span class="text-primary italic">VOID</span>.
+                </h1>
+<p class="text-on-surface-variant font-body text-lg leading-relaxed max-w-md">
+                    Join an exclusive collective of nocturnal curators. Experience fashion through a lens of electric noir.
+                </p>
+</div>
+<!-- Asymmetric Floating Element -->
+<div class="absolute top-24 right-12 w-48 h-72 rounded-3xl overflow-hidden glass-panel border border-outline-variant/20 p-2 rotate-6">
+<img alt="Fashion detail" class="w-full h-full object-cover rounded-2xl" data-alt="Close up of luxury textured fabric with violet neon light reflecting off metallic details in a dark setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAifhSMBaTCh2nZWmqnTwVq9yB-znElFE4NXR00knPTENmd9ClJB_5VPsdDLgqW8bSF-sE_9zugna7jLHVKJY5amFJKekCTZPYIIJiZSr6Q-wNWk2uNz05ql_hmLgGMUR5EBgEtVNKkUki5YL4ODR_UwSzsGqeT9hBnwsveeb7Dn346LDR1CSFEfFBETixefagay71KZ1cZTwueB2yfCEpum1N8G8Yp3-QydMXf4SHCEoEVSZ3QkTWl8hAS0BlQHH5qgP5eEXjgJfA"/>
+</div>
+</section>
+<!-- Right: Registration Form -->
+<section class="flex flex-col justify-center items-center p-6 sm:p-12 md:p-24 bg-surface">
+<div class="w-full max-w-md">
+<div class="mb-10">
+<h2 class="font-montserrat font-bold text-3xl text-on-background mb-2">Create Account</h2>
+<p class="text-on-surface-variant font-body text-sm">Welcome to the inner circle. Start your journey.</p>
+</div>
+<form class="space-y-6">
+<!-- Name Input (Glassmorphic) -->
+<div class="space-y-2">
+<label class="text-[10px] font-headline uppercase tracking-widest text-primary font-bold ml-1">Full Name</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-none rounded-xl px-4 py-4 text-on-surface focus:ring-1 focus:ring-primary/40 placeholder:text-outline/40 font-montserrat transition-all" placeholder="Full Name" type="text" value="Fathima Thahiya"/>
+<div class="absolute inset-0 rounded-xl pointer-events-none border border-outline-variant/10"></div>
+</div>
+</div>
+<!-- Email Input (Glassmorphic) -->
+<div class="space-y-2">
+<label class="text-[10px] font-headline uppercase tracking-widest text-primary font-bold ml-1">Email Address</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-none rounded-xl px-4 py-4 text-on-surface focus:ring-1 focus:ring-primary/40 placeholder:text-outline/40 font-montserrat transition-all" placeholder="Email Address" type="email" value="Thahiya@gmail.com"/>
+<div class="absolute inset-0 rounded-xl pointer-events-none border border-outline-variant/10"></div>
+</div>
+</div>
+<!-- Password Input (Glassmorphic) -->
+<div class="space-y-2">
+<label class="text-[10px] font-headline uppercase tracking-widest text-primary font-bold ml-1">Password</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-none rounded-xl px-4 py-4 text-on-surface focus:ring-1 focus:ring-primary/40 placeholder:text-outline/40 font-montserrat transition-all" placeholder="••••••••" type="password" value="password123"/>
+<div class="absolute inset-0 rounded-xl pointer-events-none border border-outline-variant/10"></div>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-xl">visibility</span>
+</button>
+</div>
+</div>
+<!-- CTA: Create Account (Glowing Violet) -->
+<button class="w-full py-4 bg-primary-container text-on-primary-container font-montserrat font-bold rounded-2xl glow-button inner-glow hover:bg-inverse-primary active:scale-95 transition-all duration-300 flex justify-center items-center gap-2 mt-4" type="submit">
+                        Create Account
+                        <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</form>
+<!-- Divider -->
+<div class="relative my-10 flex items-center">
+<div class="flex-grow h-[1px] bg-outline-variant/20"></div>
+<span class="px-4 text-[10px] font-headline uppercase tracking-widest text-outline">or continue with</span>
+<div class="flex-grow h-[1px] bg-outline-variant/20"></div>
+</div>
+<!-- Social Sign-up -->
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-3 py-3 rounded-xl bg-surface-container-low border border-outline-variant/10 hover:bg-surface-container-high transition-colors active:scale-[0.98]">
+<svg class="w-5 h-5" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="currentColor"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="currentColor"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="currentColor"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="currentColor"></path>
+</svg>
+<span class="font-montserrat text-sm font-semibold">Google</span>
+</button>
+<button class="flex items-center justify-center gap-3 py-3 rounded-xl bg-surface-container-low border border-outline-variant/10 hover:bg-surface-container-high transition-colors active:scale-[0.98]">
+<svg class="w-5 h-5" viewbox="0 0 24 24">
+<path d="M17.05 20.28c-.98.95-2.05 1.79-3.26 1.72-1.18-.07-1.56-.79-2.94-.79-1.39 0-1.81.77-2.94.81-1.2.04-2.31-.87-3.32-2.33C2.51 16.65 1 12.87 1 9.4c0-3.5 2.16-5.38 4.38-5.38 1.15 0 2.24.43 2.94.85 1.02.6 1.41.87 2.68.87s1.6-.27 2.62-.87c.7-.42 1.79-.85 2.94-.85 2.22 0 4.38 1.88 4.38 5.38 0 1.54-.42 3.19-1.24 4.88-.83 1.72-2.01 3.52-2.67 4zM12.01 7.17c-2.04 0-3.12-1.3-3.12-2.8 0-1.5 1.08-2.8 3.12-2.8s3.12 1.3 3.12 2.8c0 1.5-1.08 2.8-3.12 2.8z" fill="currentColor"></path>
+</svg>
+<span class="font-montserrat text-sm font-semibold">Apple</span>
+</button>
+</div>
+<p class="mt-10 text-center font-body text-xs text-outline">
+                    Already a curator? 
+                    <a class="text-primary font-bold hover:underline ml-1" href="#">Login here</a>
+</p>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Shell (JSON Prediction - Suppressed on Task Focused screens usually, but kept as a guide to hierarchy) -->
+<!-- Suppressed for Focus Flow as per Rule: "Automatic Suppression: You MUST exclude the navigation shell if the page intent is: Login, Sign-up, Onboarding" -->
+<!-- Ambient Decorative Blurs -->
+<div class="fixed top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/10 blur-[120px] pointer-events-none"></div>
+<div class="fixed bottom-[-10%] right-[-10%] w-[30%] h-[30%] bg-secondary-container/10 blur-[100px] pointer-events-none"></div>
+</body></html>

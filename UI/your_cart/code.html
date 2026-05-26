@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#cfc2d7",
+                    "on-error": "#690005",
+                    "on-primary-fixed-variant": "#6700b5",
+                    "tertiary-fixed-dim": "#ffb873",
+                    "tertiary": "#ffb873",
+                    "surface-container-lowest": "#0e0e0e",
+                    "outline-variant": "#4c4354",
+                    "secondary-fixed": "#efdbff",
+                    "on-background": "#e5e2e1",
+                    "on-tertiary": "#4b2800",
+                    "error": "#ffb4ab",
+                    "surface-container": "#201f1f",
+                    "primary-fixed-dim": "#dcb8ff",
+                    "inverse-on-surface": "#313030",
+                    "on-tertiary-container": "#ffdaba",
+                    "on-secondary-container": "#d2a6ff",
+                    "inverse-surface": "#e5e2e1",
+                    "on-surface": "#e5e2e1",
+                    "error-container": "#93000a",
+                    "outline": "#988ca0",
+                    "surface-tint": "#dcb8ff",
+                    "on-error-container": "#ffdad6",
+                    "secondary-container": "#5d3587",
+                    "surface-container-low": "#1c1b1b",
+                    "on-secondary": "#43196d",
+                    "surface-container-high": "#2a2a2a",
+                    "secondary-fixed-dim": "#dcb8ff",
+                    "tertiary-container": "#935400",
+                    "on-primary-container": "#eed9ff",
+                    "on-tertiary-fixed": "#2d1600",
+                    "on-secondary-fixed": "#2c0051",
+                    "secondary": "#dcb8ff",
+                    "on-tertiary-fixed-variant": "#6a3b00",
+                    "surface": "#131313",
+                    "on-primary-fixed": "#2c0051",
+                    "primary-container": "#8a2be2",
+                    "surface-container-highest": "#353534",
+                    "background": "#131313",
+                    "on-primary": "#480081",
+                    "primary": "#dcb8ff",
+                    "surface-variant": "#353534",
+                    "inverse-primary": "#8422dc",
+                    "primary-fixed": "#efdbff",
+                    "surface-dim": "#131313",
+                    "on-secondary-fixed-variant": "#5b3385",
+                    "tertiary-fixed": "#ffdcbf",
+                    "surface-bright": "#3a3939"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "xxl": "1.5rem"
+            },
+            "fontFamily": {
+                    "headline": ["Epilogue"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-nav {
+        background: rgba(58, 57, 57, 0.6);
+        backdrop-filter: blur(20px);
+      }
+      .violet-glow-btn {
+        box-shadow: 0px 24px 48px -12px rgba(138, 43, 226, 0.3);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen">
+<!-- TopAppBar -->
+<header class="bg-stone-950/60 backdrop-blur-xl docked full-width top-0 sticky z-50 shadow-[0_24_48px_-12px_rgba(138,43,226,0.12)]">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="hover:bg-stone-800/50 transition-all p-2 rounded-full active:scale-95">
+<span class="material-symbols-outlined text-violet-400">menu</span>
+</button>
+<h1 class="text-2xl font-black tracking-tighter text-stone-100 font-headline">Vivid Midnight</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="hover:bg-stone-800/50 transition-all p-2 rounded-full active:scale-95">
+<span class="material-symbols-outlined text-violet-400">search</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-4xl mx-auto px-6 pt-8 pb-32">
+<!-- Page Headline -->
+<div class="mb-10">
+<span class="text-primary text-[10px] uppercase tracking-[0.2em] font-bold mb-2 block">Curated Collection</span>
+<h2 class="text-4xl md:text-5xl font-black font-headline tracking-tight text-on-surface">Your Selection</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Cart Items List -->
+<div class="lg:col-span-7 space-y-6">
+<!-- Item 1 -->
+<div class="bg-surface-container-low p-4 rounded-xxl flex gap-4 group hover:bg-surface-container-high transition-all duration-300">
+<div class="w-24 h-32 rounded-xl overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close-up of a luxury electric violet silk garment with intricate metallic embroidery on a dark studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFBiNh9JPha8O77ajNsgW7ZYaCI61mukcF2vMC59RWufjLdC95R4qxx_-0py6cXLtOuf-nHC5RG4D5hAWR0-FsIVR4mVd7QNehnd2n7yX0muZRuQjNgl9_j960936BzQq7Iu0XKqVYZOvl_-3m1EF3eVSAJyf3KLq44TBFqoPOC_62jrQ3YxHBpSRuh800GgMeGnk_fVFPx-jTWwD3WkkMM-guGiCp9YtfohRAmlWal694w1dGiRlQPFtm93aYZQUAVfZ0vIJBKVY"/>
+</div>
+<div class="flex flex-col justify-between py-1 flex-grow">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline font-bold text-lg text-on-surface">Neon Veil Blazer</h3>
+<button class="text-stone-500 hover:text-error transition-colors">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+</div>
+<p class="text-sm text-stone-400 mt-1">Midnight Black / XL</p>
+</div>
+<div class="flex justify-between items-end">
+<div class="flex items-center bg-surface-container-lowest rounded-lg p-1">
+<button class="w-8 h-8 flex items-center justify-center text-stone-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">remove</span>
+</button>
+<span class="w-10 text-center font-bold text-sm">1</span>
+<button class="w-8 h-8 flex items-center justify-center text-stone-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+<span class="font-headline font-bold text-on-surface">LKR 42,500</span>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-low p-4 rounded-xxl flex gap-4 group hover:bg-surface-container-high transition-all duration-300">
+<div class="w-24 h-32 rounded-xl overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="High-end streetwear sneakers in matte black and vibrant purple accents resting on a dark reflective surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPcB9NI8pcdnoBD45-aJDbX0YTy40fLbbm6nLgM_Vq0UmcLRE0SdtvrfGCbDD1vvGdJL7JKNO6cIbxCVSZyvIesfKIkvsmdcwlNe9iUaS4xAauBWHB3-Pw2jo98fk2A3kBxtiGQvKFCgeIyHWJM2vaEWczNwy6qaNcaxhvtMsnq94uYveVCaY2acn42b4L8bNyFwfMJ0WB_blCyp8EwrJ4eoa9MYpLhnuCcCsHFZa7iaQxCsPIV94OSr8YO0MWKoVSnCFH49yVay4"/>
+</div>
+<div class="flex flex-col justify-between py-1 flex-grow">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline font-bold text-lg text-on-surface">Ultraviolet Strider</h3>
+<button class="text-stone-500 hover:text-error transition-colors">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+</div>
+<p class="text-sm text-stone-400 mt-1">Phantom Gray / 42</p>
+</div>
+<div class="flex justify-between items-end">
+<div class="flex items-center bg-surface-container-lowest rounded-lg p-1">
+<button class="w-8 h-8 flex items-center justify-center text-stone-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">remove</span>
+</button>
+<span class="w-10 text-center font-bold text-sm">2</span>
+<button class="w-8 h-8 flex items-center justify-center text-stone-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+<span class="font-headline font-bold text-on-surface">LKR 84,000</span>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="bg-surface-container-low p-4 rounded-xxl flex gap-4 group hover:bg-surface-container-high transition-all duration-300">
+<div class="w-24 h-32 rounded-xl overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A minimalist techwear accessory, a sleek black crossbody bag with violet zippers against a dark textured concrete wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_eVkZDwU-y6TIlOJCQ8AQ4epttBEp6r08X3muIUWXxInDu_yRuf6tru1a357U-CWqCSB95nPjnkf8VrHXnl3Ci3A0MQi0J8sBogmDCxWwTuy2HJGnw1toTTJBZe79ZJM1mjejDqh333roF5e4l4tSK8dPtqhFxk1vzN5yGSzp9NKBa6cNFJg4UOnOCKn0re5WaxqkNzfTdmabVrXNa1jQxgHvXoQJDsfnrJEHPE4ZkDgfdW8iFhy9NnmRWF5_NpiuAEWgN5Wok5Y"/>
+</div>
+<div class="flex flex-col justify-between py-1 flex-grow">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline font-bold text-lg text-on-surface">Cyber Sling Bag</h3>
+<button class="text-stone-500 hover:text-error transition-colors">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+</div>
+<p class="text-sm text-stone-400 mt-1">One Size</p>
+</div>
+<div class="flex justify-between items-end">
+<div class="flex items-center bg-surface-container-lowest rounded-lg p-1">
+<button class="w-8 h-8 flex items-center justify-center text-stone-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">remove</span>
+</button>
+<span class="w-10 text-center font-bold text-sm">1</span>
+<button class="w-8 h-8 flex items-center justify-center text-stone-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+<span class="font-headline font-bold text-on-surface">LKR 12,800</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Summary Section -->
+<div class="lg:col-span-5">
+<div class="bg-surface-container-high rounded-xxl p-8 sticky top-24">
+<h3 class="text-xl font-headline font-bold mb-6">Order Summary</h3>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between text-stone-400">
+<span class="text-sm">Subtotal</span>
+<span class="text-on-surface font-medium">LKR 139,300.00</span>
+</div>
+<div class="flex justify-between text-stone-400">
+<span class="text-sm">Shipping</span>
+<span class="text-primary font-medium">LKR 1,500.00</span>
+</div>
+<div class="flex justify-between text-stone-400 pb-4 border-b border-outline-variant/20">
+<span class="text-sm">Tax</span>
+<span class="text-on-surface font-medium">LKR 4,200.00</span>
+</div>
+<div class="flex justify-between items-baseline pt-2">
+<span class="font-headline font-bold text-lg">Total</span>
+<div class="text-right">
+<span class="block text-2xl font-black text-on-surface tracking-tight font-headline">LKR 145,000.00</span>
+</div>
+</div>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container py-5 rounded-xxl font-headline font-bold text-lg violet-glow-btn hover:bg-inverse-primary transition-all active:scale-[0.98] relative overflow-hidden group">
+<span class="relative z-10">Proceed to Checkout</span>
+<div class="absolute inset-0 bg-gradient-to-r from-primary-container to-inverse-primary opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</button>
+<div class="mt-6 flex items-center justify-center gap-2 text-stone-500">
+<span class="material-symbols-outlined text-sm">lock</span>
+<span class="text-[11px] uppercase tracking-widest font-medium">Secure Checkout Powered by Stripe</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] rounded-3xl overflow-hidden bg-stone-800/70 backdrop-blur-2xl z-50 shadow-[0px_24px_48px_-12px_rgba(138,43,226,0.15)] flex justify-around items-center px-4 py-4 md:hidden">
+<a class="flex flex-col items-center justify-center text-stone-500 hover:text-stone-100 transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Epilogue'] text-[10px] uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-violet-400 relative after:content-[''] after:absolute after:bottom-[-8px] after:w-1 after:h-1 after:bg-violet-400 after:rounded-full" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+<span class="font-['Epilogue'] text-[10px] uppercase tracking-widest mt-1">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 hover:text-stone-100 transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Epilogue'] text-[10px] uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

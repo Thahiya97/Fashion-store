@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#cfc2d7",
+                        "on-error": "#690005",
+                        "on-primary-fixed-variant": "#6700b5",
+                        "tertiary-fixed-dim": "#ffb873",
+                        "tertiary": "#ffb873",
+                        "surface-container-lowest": "#0e0e0e",
+                        "outline-variant": "#4c4354",
+                        "secondary-fixed": "#efdbff",
+                        "on-background": "#e5e2e1",
+                        "on-tertiary": "#4b2800",
+                        "error": "#ffb4ab",
+                        "surface-container": "#201f1f",
+                        "primary-fixed-dim": "#dcb8ff",
+                        "inverse-on-surface": "#313030",
+                        "on-tertiary-container": "#ffdaba",
+                        "on-secondary-container": "#d2a6ff",
+                        "inverse-surface": "#e5e2e1",
+                        "on-surface": "#e5e2e1",
+                        "error-container": "#93000a",
+                        "outline": "#988ca0",
+                        "surface-tint": "#dcb8ff",
+                        "on-error-container": "#ffdad6",
+                        "secondary-container": "#5d3587",
+                        "surface-container-low": "#1c1b1b",
+                        "on-secondary": "#43196d",
+                        "surface-container-high": "#2a2a2a",
+                        "secondary-fixed-dim": "#dcb8ff",
+                        "tertiary-container": "#935400",
+                        "on-primary-container": "#eed9ff",
+                        "on-tertiary-fixed": "#2d1600",
+                        "on-secondary-fixed": "#2c0051",
+                        "secondary": "#dcb8ff",
+                        "on-tertiary-fixed-variant": "#6a3b00",
+                        "surface": "#131313",
+                        "on-primary-fixed": "#2c0051",
+                        "primary-container": "#8a2be2",
+                        "surface-container-highest": "#353534",
+                        "background": "#131313",
+                        "on-primary": "#480081",
+                        "primary": "#dcb8ff",
+                        "surface-variant": "#353534",
+                        "inverse-primary": "#8422dc",
+                        "primary-fixed": "#efdbff",
+                        "surface-dim": "#131313",
+                        "on-secondary-fixed-variant": "#5b3385",
+                        "tertiary-fixed": "#ffdcbf",
+                        "surface-bright": "#3a3939"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Epilogue"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30">
+<!-- TopAppBar -->
+<header class="bg-stone-950/60 backdrop-blur-xl docked full-width top-0 sticky z-50 shadow-[0_24_48px_-12px_rgba(138,43,226,0.12)] tonal shift bg-stone-900/40">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="text-violet-600 dark:text-violet-400 hover:bg-stone-800/50 transition-all p-2 rounded-full active:duration-150 scale-95">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="text-2xl font-black tracking-tighter text-stone-100 dark:text-stone-100 font-['Epilogue']">Vivid Midnight</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="text-stone-400 hover:bg-stone-800/50 transition-all p-2 rounded-full active:duration-150 scale-95">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pb-32">
+<!-- Welcome Message -->
+<section class="px-6 pt-8 pb-4">
+<p class="text-primary font-label font-medium uppercase tracking-[0.2em] text-xs mb-1">MEMBER EXCLUSIVE</p>
+<h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface">Welcome back, Fathima Thahiya</h2>
+</section>
+<!-- Featured Products Carousel (Asymmetric Horizontal Scroll) -->
+<section class="mt-4 overflow-hidden">
+<div class="flex gap-6 overflow-x-auto px-6 hide-scrollbar snap-x snap-mandatory">
+<div class="flex-none w-[85vw] md:w-[60vw] snap-center">
+<div class="relative aspect-[4/5] rounded-[2rem] overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Avant-garde high fashion model in a vibrant purple sculptural dress against a dark, minimalist concrete background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAvY0grbuNHrBhv8S4aqTvmaG-sV09i70I-5lrX40kzR1Yc-zb_XgO0LS96Ir4iLFqMsz3TNGfV1EcufH1vG1FOei9MPN2qVchXX_UUfy5sxQyCUc1U7uCIz3HFtShiC9AownCJpz0HtOcjT2COt4noEIlDG-md_5GJMo52P6d4AvuogAsmJ1PrascG9ilaiu4hPEwB2VRgbZaB1IeTZFBZGRkwmrZytTsHW6GTIvV2fIlORnHJsy4NL8obnwD6hGEHwut_GqSU6s"/>
+<div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-8 left-8 right-8">
+<p class="text-primary-fixed-dim font-label text-sm font-bold uppercase tracking-widest mb-2">Editor's Choice</p>
+<h3 class="font-headline text-2xl font-black text-white mb-4">Neon Noir Collection</h3>
+<button class="px-6 py-3 bg-primary-container text-on-primary-container rounded-xl font-bold text-sm shadow-[0px_24px_48px_-12px_rgba(138,43,226,0.5)]">Explore Now</button>
+</div>
+</div>
+</div>
+<div class="flex-none w-[85vw] md:w-[60vw] snap-center">
+<div class="relative aspect-[4/5] rounded-[2rem] overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Sleek high-fashion portrait of a model wearing iridescent metallic accessories with deep violet dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUfGOK1oOh44HfNWaMyibM9MATjzgCsk6H0aFPHVNhlM3ErLDrFawhvuz03wZuCvMdwSgwB94YeWWtrQE6BrFId07KuM9wGoolf3WBA96KH8pMno_ZyHpf6O9f2AazxhfvznNTqS8p7bsDAlBVDorzV6UUxJ9yANi8p2F602e-9lgXOxX9DJj71GAJGjvj3bZwxfMA3SaNGXqXoiQQpvwgDKWX8wDT9MTTObEO37VL8XcVIN80io1tfTWkbu57PZQzeZgc5nlakQA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-8 left-8 right-8">
+<p class="text-primary-fixed-dim font-label text-sm font-bold uppercase tracking-widest mb-2">New Arrivals</p>
+<h3 class="font-headline text-2xl font-black text-white mb-4">The Chrome Pulse</h3>
+<button class="px-6 py-3 bg-surface-bright/20 backdrop-blur-xl border border-outline-variant/30 text-white rounded-xl font-bold text-sm">View Capsule</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Categories Section -->
+<section class="mt-12">
+<div class="px-6 flex items-center justify-between mb-6">
+<h3 class="font-headline text-xl font-bold tracking-tight">Browse Categories</h3>
+<span class="text-primary text-sm font-medium">See All</span>
+</div>
+<div class="flex gap-4 overflow-x-auto px-6 hide-scrollbar">
+<button class="flex-none px-8 py-4 bg-surface-container-high rounded-2xl border border-outline-variant/10 text-on-surface font-headline font-bold text-lg hover:bg-primary-container hover:text-white transition-all">
+                    Apparel
+                </button>
+<button class="flex-none px-8 py-4 bg-surface-container-high rounded-2xl border border-outline-variant/10 text-on-surface font-headline font-bold text-lg hover:bg-primary-container hover:text-white transition-all">
+                    Accessories
+                </button>
+<button class="flex-none px-8 py-4 bg-surface-container-high rounded-2xl border border-outline-variant/10 text-on-surface font-headline font-bold text-lg hover:bg-primary-container hover:text-white transition-all">
+                    Footwear
+                </button>
+<button class="flex-none px-8 py-4 bg-surface-container-high rounded-2xl border border-outline-variant/10 text-on-surface font-headline font-bold text-lg hover:bg-primary-container hover:text-white transition-all">
+                    Jewelry
+                </button>
+</div>
+</section>
+<!-- Curated for You (Bento Grid Style) -->
+<section class="mt-16 px-6">
+<div class="flex items-end gap-2 mb-8">
+<h3 class="font-headline text-2xl font-black tracking-tighter">Curated for You</h3>
+<div class="h-1 w-1 bg-primary rounded-full mb-2"></div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Large Feature Card -->
+<div class="col-span-2 bg-surface-container-low rounded-[2rem] p-6 group">
+<div class="relative h-64 rounded-2xl overflow-hidden mb-6">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Hyper-detailed high-end stiletto heels with neon violet accents sitting on a reflective dark obsidian surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWY9uaxNuzGsNm3V4C_KcF8ZsbtMheJgXlRB6mOcrH-Jn0psXce3DBCLP03_LsRVKc2KTZhVRZcRHkJtvy_kT7ZMyHQi9LyhyhU6F0M9Hgx1cqAJ2QmJSaa94wNDx8MLsSY-2Yzsg5AHCI8o2DS14bWAB-uthUibY5pDmNEMfaABzNXkgjgiV7mNlw_wMNcGXn9OB69ZUo3Uyls58Z_EW6jiO7NJ44w8on7mzZPBmmJLWT9mwlEGEnR1LmR2yAKUYWnTHXSAzWFYw"/>
+</div>
+<div>
+<span class="text-primary-fixed-dim text-[10px] font-bold uppercase tracking-[0.3em]">Boutique Exclusive</span>
+<h4 class="font-headline text-xl font-bold mt-1">Midnight Orbit Stilettos</h4>
+<div class="flex items-center justify-between mt-4">
+<p class="font-headline text-lg text-on-surface-variant">$1,250</p>
+<button class="w-10 h-10 rounded-full bg-surface-bright flex items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Item 2 -->
+<div class="bg-surface-container-low rounded-[2rem] p-4 group">
+<div class="relative aspect-square rounded-2xl overflow-hidden mb-4">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Luxury minimal leather handbag in matte black with violet silk lining and silver hardware details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlV_N-aXvc73JKa9oGkQfWOx4N7TiI8BAQ-RWED2f7zuFLVJsLUJtl62qB7BY8ZkO_INxQYY_b4nS67jZXyGdluapESn5X4LH6z0-YMb7NvS65gOsc3ACw4JZd3csJegPpz_07oSfgXzdLlJW9AxXe6MLtKdG0BuCRpvchOYLfzvWCjGsaSgoO4r2wdvindak57j_WrwRN9G5jHCQKWVne3eFJzfYIVO7RaMAYTeqI55Hbb5iR-Ha09btnWK7ek1tD88bjJJJWGL8"/>
+</div>
+<h4 class="font-headline text-sm font-bold truncate">Void Clutch</h4>
+<p class="text-primary-fixed-dim text-sm mt-1">$480</p>
+</div>
+<!-- Product Item 3 -->
+<div class="bg-surface-container-low rounded-[2rem] p-4 group">
+<div class="relative aspect-square rounded-2xl overflow-hidden mb-4">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Elegant sheer violet fabric draping over a silhouette of a model in shadows, high fashion editorial lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyHUnJe0I2A-dAcMfHJGO0cAxZmszFSLlqoAyaJ6rhaS7OnI3EZb9kAI5XngSkE9rRHDzwUSSiQreUOQ1ur7qLqiDX8ZL3b1RzUN6Zc3r3pA9JtC9oZvoi0njsejRZpFPGFRKZmBWdLS22eL4WBj1ASIe8b6Gqt6rRPW8As_vBUG92QPE-gDlK9eiBIq_n1DvfNgll4s3L-kRzQdHsT6MMTcPFVWFabkge-B966jhhrPsqXgjbe_a3UJNCm3mv6b4TO1-JRRPXfnM"/>
+</div>
+<h4 class="font-headline text-sm font-bold truncate">Aura Scarf</h4>
+<p class="text-primary-fixed-dim text-sm mt-1">$220</p>
+</div>
+</div>
+</section>
+<!-- Newsletter / Community Section -->
+<section class="mt-16 px-6">
+<div class="bg-gradient-to-br from-primary-container/20 to-surface-container-high rounded-[2.5rem] p-10 relative overflow-hidden border border-outline-variant/10">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/10 blur-3xl -mr-16 -mt-16 rounded-full"></div>
+<div class="relative z-10">
+<h3 class="font-headline text-2xl font-black tracking-tight leading-tight mb-4">Join the Inner Circle</h3>
+<p class="text-on-surface-variant text-sm mb-8 leading-relaxed">Unlock private viewings and early access to drops by joining our curated list.</p>
+<div class="flex flex-col gap-3">
+<input class="bg-surface-container-lowest border-none rounded-xl px-4 py-4 text-sm focus:ring-1 focus:ring-primary/40 placeholder:text-stone-600" placeholder="Email address" type="email"/>
+<button class="bg-primary text-on-primary font-bold py-4 rounded-xl shadow-lg active:scale-95 transition-transform">Subscribe</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-0 w-full z-50 flex justify-around items-center px-4">
+<div class="bg-stone-800/70 backdrop-blur-2xl fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] rounded-3xl overflow-hidden flex justify-around items-center py-4 shadow-[0px_24px_48px_-12px_rgba(138,43,226,0.15)] focus-on-negative-space">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center justify-center text-violet-400 relative after:content-[''] after:absolute after:bottom-[-4px] after:w-1 after:h-1 after:bg-violet-400 after:rounded-full tap-highlight-none active:scale-90 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Epilogue'] text-[10px] uppercase tracking-widest mt-1">Home</span>
+</a>
+<!-- Cart -->
+<a class="flex flex-col items-center justify-center text-stone-500 hover:text-stone-100 transition-colors tap-highlight-none active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="font-['Epilogue'] text-[10px] uppercase tracking-widest mt-1">Cart</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-stone-500 hover:text-stone-100 transition-colors tap-highlight-none active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Epilogue'] text-[10px] uppercase tracking-widest mt-1">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>

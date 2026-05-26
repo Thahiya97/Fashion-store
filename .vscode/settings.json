@@ -1,0 +1,9 @@
+{
+  // Flutter/Dart write large temp files (e.g. app.dill). If C: is almost full (errno 112),
+  // point TEMP at a drive with free space. Adjust the path if you use a different letter.
+  "terminal.integrated.env.windows": {
+    "PATH": "C:\\Users\\DELL\\Desktop\\flutter_windows_3.41.6-stable\\flutter\\bin;${env:PATH}",
+    "TMP": "D:\\flutter_temp",
+    "TEMP": "D:\\flutter_temp"
+  }
+}

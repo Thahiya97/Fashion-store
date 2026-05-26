@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checkout | Vivid Midnight</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#cfc2d7",
+                    "on-error": "#690005",
+                    "on-primary-fixed-variant": "#6700b5",
+                    "tertiary-fixed-dim": "#ffb873",
+                    "tertiary": "#ffb873",
+                    "surface-container-lowest": "#0e0e0e",
+                    "outline-variant": "#4c4354",
+                    "secondary-fixed": "#efdbff",
+                    "on-background": "#e5e2e1",
+                    "on-tertiary": "#4b2800",
+                    "error": "#ffb4ab",
+                    "surface-container": "#201f1f",
+                    "primary-fixed-dim": "#dcb8ff",
+                    "inverse-on-surface": "#313030",
+                    "on-tertiary-container": "#ffdaba",
+                    "on-secondary-container": "#d2a6ff",
+                    "inverse-surface": "#e5e2e1",
+                    "on-surface": "#e5e2e1",
+                    "error-container": "#93000a",
+                    "outline": "#988ca0",
+                    "surface-tint": "#dcb8ff",
+                    "on-error-container": "#ffdad6",
+                    "secondary-container": "#5d3587",
+                    "surface-container-low": "#1c1b1b",
+                    "on-secondary": "#43196d",
+                    "surface-container-high": "#2a2a2a",
+                    "secondary-fixed-dim": "#dcb8ff",
+                    "tertiary-container": "#935400",
+                    "on-primary-container": "#eed9ff",
+                    "on-tertiary-fixed": "#2d1600",
+                    "on-secondary-fixed": "#2c0051",
+                    "secondary": "#dcb8ff",
+                    "on-tertiary-fixed-variant": "#6a3b00",
+                    "surface": "#131313",
+                    "on-primary-fixed": "#2c0051",
+                    "primary-container": "#8a2be2",
+                    "surface-container-highest": "#353534",
+                    "background": "#131313",
+                    "on-primary": "#480081",
+                    "primary": "#dcb8ff",
+                    "surface-variant": "#353534",
+                    "inverse-primary": "#8422dc",
+                    "primary-fixed": "#efdbff",
+                    "surface-dim": "#131313",
+                    "on-secondary-fixed-variant": "#5b3385",
+                    "tertiary-fixed": "#ffdcbf",
+                    "surface-bright": "#3a3939"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Epilogue"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(58, 57, 57, 0.1);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(76, 67, 84, 0.2);
+        }
+        .glow-button {
+            background: linear-gradient(135deg, #8A2BE2 0%, #8422DC 100%);
+            box-shadow: 0px 24px 48px -12px rgba(138, 43, 226, 0.3);
+            position: relative;
+        }
+        .glow-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: #DCB8FF;
+            opacity: 0.4;
+            border-radius: inherit;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container min-h-screen">
+<!-- Top Navigation Anchor (As per Shared Components JSON) -->
+<!-- Shell suppressed for Focused Transactional journey as per rules, but identity headline used -->
+<header class="bg-stone-950/60 backdrop-blur-xl sticky top-0 z-50 w-full flex justify-between items-center px-6 py-4 shadow-[0_24_48px_-12px_rgba(138,43,226,0.12)]">
+<div class="flex items-center gap-4">
+<button class="text-stone-400 hover:bg-stone-800/50 p-2 rounded-full transition-all active:scale-95">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-['Epilogue'] text-2xl font-black tracking-tighter text-stone-100">Vivid Midnight</h1>
+</div>
+<div class="text-stone-400 font-medium tracking-tight">Checkout</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-12 lg:py-20">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Column: Checkout Details -->
+<div class="lg:col-span-8 space-y-12">
+<!-- Section Header -->
+<div>
+<span class="font-label uppercase tracking-widest text-primary text-xs font-bold mb-2 block">Secure Transaction</span>
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface">Finalize your selection</h2>
+</div>
+<!-- Delivery Address Section -->
+<section class="space-y-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">local_shipping</span>
+<h3 class="font-headline text-xl font-bold">Delivery Address</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<label class="group block bg-surface-container-lowest p-6 rounded-xl border border-transparent focus-within:border-primary/40 transition-all cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<span class="text-xs font-bold uppercase tracking-tighter text-on-surface-variant">Default Home</span>
+<input checked="" class="text-primary-container focus:ring-primary-container bg-surface-container-high border-outline-variant" name="address" type="radio"/>
+</div>
+<p class="text-on-surface font-medium">No. 42, Skyline Avenue</p>
+<p class="text-on-surface-variant text-sm">Colombo 00700, Sri Lanka</p>
+<p class="text-on-surface-variant text-sm mt-2">+94 77 123 4567</p>
+</label>
+<button class="flex flex-col items-center justify-center p-6 rounded-xl border-2 border-dashed border-outline-variant/30 text-on-surface-variant hover:border-primary/40 hover:text-primary transition-all group">
+<span class="material-symbols-outlined mb-2 text-3xl">add_location_alt</span>
+<span class="font-medium">Add New Address</span>
+</button>
+</div>
+</section>
+<!-- Payment Methods Section -->
+<section class="space-y-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">payments</span>
+<h3 class="font-headline text-xl font-bold">Payment Methods</h3>
+</div>
+<div class="space-y-3">
+<!-- Card Payment -->
+<div class="bg-surface-container-high rounded-2xl p-6 transition-all border border-transparent hover:border-outline-variant/50">
+<label class="flex items-center justify-between cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-highest rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">credit_card</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Credit / Debit Card</p>
+<p class="text-xs text-on-surface-variant">Visa, Mastercard, AMEX</p>
+</div>
+</div>
+<input class="text-primary-container focus:ring-primary-container bg-surface-container-high border-outline-variant" name="payment" type="radio"/>
+</label>
+<div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant ml-1">Card Number</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-xl px-4 py-3 text-on-surface focus:ring-1 focus:ring-primary/40 placeholder:text-stone-700" placeholder="•••• •••• •••• ••••" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant ml-1">Expiry</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-xl px-4 py-3 text-on-surface focus:ring-1 focus:ring-primary/40 placeholder:text-stone-700" placeholder="MM/YY" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant ml-1">CVV</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-xl px-4 py-3 text-on-surface focus:ring-1 focus:ring-primary/40 placeholder:text-stone-700" placeholder="•••" type="password"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Cash On Delivery -->
+<label class="flex items-center justify-between p-6 bg-surface-container-low rounded-2xl border border-transparent hover:border-outline-variant/30 cursor-pointer transition-all">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-high rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant">payments</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Cash on Delivery</p>
+<p class="text-xs text-on-surface-variant">Pay when you receive the package</p>
+</div>
+</div>
+<input checked="" class="text-primary-container focus:ring-primary-container bg-surface-container-high border-outline-variant" name="payment" type="radio"/>
+</label>
+</div>
+</section>
+</div>
+<!-- Right Column: Order Summary (Sticky) -->
+<div class="lg:col-span-4 lg:sticky lg:top-28">
+<div class="bg-surface-container-low rounded-3xl p-8 border border-outline-variant/20 shadow-2xl">
+<h3 class="font-headline text-2xl font-extrabold mb-8 tracking-tight">Order Summary</h3>
+<!-- Items Mini-List -->
+<div class="space-y-6 mb-8">
+<div class="flex gap-4">
+<div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="high-fashion urban streetwear editorial shot with neon violet lighting and deep charcoal background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6igFuRvUw1itG0zyHY0NJwlQYwij_K480EdbxZks4apc0_8XprWyUdDCp29opFs8Fqz5J0NHWa1bSpjsVVdRnN3XSH5zxAJqjBCUQa2c_c9lbFTlQc2E7XXe8Ahhf13KqP2AiYZr0Ns7wLoW6N3wDaX8-fn9dElJMkPHT3THrjUbrPeyhsX4pFDWGLNh5MpN-JPQK-8F9Hby1UQF2QFrUZYzEi8-pkREXAXBRmE5ADzEYb7DtFS2P-QVf-x5qw8ELjMGJH0OWVFY"/>
+</div>
+<div class="flex-grow">
+<p class="font-bold text-on-surface text-sm line-clamp-1">Midnight Velvet Blazer</p>
+<p class="text-on-surface-variant text-xs mb-1">Size: Large • Qty: 1</p>
+<p class="text-primary font-bold text-sm">LKR 24,500.00</p>
+</div>
+</div>
+</div>
+<div class="space-y-4 border-t border-outline-variant/20 pt-8">
+<div class="flex justify-between text-on-surface-variant">
+<span class="text-sm">Subtotal</span>
+<span class="font-medium">LKR 24,500.00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span class="text-sm">Shipping</span>
+<span class="font-medium">LKR 450.00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span class="text-sm">Discount</span>
+<span class="text-tertiary font-medium">- LKR 1,200.00</span>
+</div>
+<div class="pt-4 mt-4 border-t border-outline-variant/50">
+<div class="flex justify-between items-end">
+<div>
+<p class="text-xs font-bold uppercase tracking-widest text-primary mb-1">Total Amount</p>
+<p class="text-3xl font-black font-headline text-on-surface">LKR 23,750.00</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 space-y-4">
+<button class="glow-button w-full py-5 rounded-2xl text-on-primary-container font-headline font-black text-lg tracking-tight transition-transform active:scale-95 group overflow-hidden">
+<span class="relative z-10 flex items-center justify-center gap-2">
+                                Place Order
+                                <span class="material-symbols-outlined text-xl group-hover:translate-x-1 transition-transform">bolt</span>
+</span>
+</button>
+<p class="text-[10px] text-center text-on-surface-variant/60 uppercase tracking-widest leading-relaxed px-4">
+                            By placing your order, you agree to Vivid Midnight's 
+                            <a class="underline decoration-primary/40 hover:text-primary" href="#">Terms of Service</a> &amp; 
+                            <a class="underline decoration-primary/40 hover:text-primary" href="#">Privacy Policy</a>
+</p>
+</div>
+<!-- Trust Badges -->
+<div class="mt-12 grid grid-cols-3 gap-4 border-t border-outline-variant/10 pt-8 opacity-40 grayscale hover:grayscale-0 hover:opacity-100 transition-all">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-xl mb-1">lock</span>
+<span class="text-[8px] font-bold uppercase tracking-tighter text-center">SSL Secure</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-xl mb-1">verified_user</span>
+<span class="text-[8px] font-bold uppercase tracking-tighter text-center">Authentic</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-xl mb-1">rebase_edit</span>
+<span class="text-[8px] font-bold uppercase tracking-tighter text-center">Fast Delivery</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Contextual Aesthetic Background Decorations -->
+<div class="fixed top-0 right-0 -z-10 w-[500px] h-[500px] bg-primary-container/5 blur-[120px] rounded-full pointer-events-none"></div>
+<div class="fixed bottom-0 left-0 -z-10 w-[400px] h-[400px] bg-secondary-container/5 blur-[100px] rounded-full pointer-events-none"></div>
+</body></html>

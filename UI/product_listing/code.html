@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vivid Midnight | Luxury Fashion</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;700;800;900&amp;family=Inter:wght@300;400;500;600&amp;family=Montserrat:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#cfc2d7",
+                        "on-error": "#690005",
+                        "on-primary-fixed-variant": "#6700b5",
+                        "tertiary-fixed-dim": "#ffb873",
+                        "tertiary": "#ffb873",
+                        "surface-container-lowest": "#0e0e0e",
+                        "outline-variant": "#4c4354",
+                        "secondary-fixed": "#efdbff",
+                        "on-background": "#e5e2e1",
+                        "on-tertiary": "#4b2800",
+                        "error": "#ffb4ab",
+                        "surface-container": "#201f1f",
+                        "primary-fixed-dim": "#dcb8ff",
+                        "inverse-on-surface": "#313030",
+                        "on-tertiary-container": "#ffdaba",
+                        "on-secondary-container": "#d2a6ff",
+                        "inverse-surface": "#e5e2e1",
+                        "on-surface": "#e5e2e1",
+                        "error-container": "#93000a",
+                        "outline": "#988ca0",
+                        "surface-tint": "#dcb8ff",
+                        "on-error-container": "#ffdad6",
+                        "secondary-container": "#5d3587",
+                        "surface-container-low": "#1c1b1b",
+                        "on-secondary": "#43196d",
+                        "surface-container-high": "#2a2a2a",
+                        "secondary-fixed-dim": "#dcb8ff",
+                        "tertiary-container": "#935400",
+                        "on-primary-container": "#eed9ff",
+                        "on-tertiary-fixed": "#2d1600",
+                        "on-secondary-fixed": "#2c0051",
+                        "secondary": "#dcb8ff",
+                        "on-tertiary-fixed-variant": "#6a3b00",
+                        "surface": "#131313",
+                        "on-primary-fixed": "#2c0051",
+                        "primary-container": "#8a2be2",
+                        "surface-container-highest": "#353534",
+                        "background": "#131313",
+                        "on-primary": "#480081",
+                        "primary": "#dcb8ff",
+                        "surface-variant": "#353534",
+                        "inverse-primary": "#8422dc",
+                        "primary-fixed": "#efdbff",
+                        "surface-dim": "#131313",
+                        "on-secondary-fixed-variant": "#5b3385",
+                        "tertiary-fixed": "#ffdcbf",
+                        "surface-bright": "#3a3939"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Epilogue"],
+                        "body": ["Inter"],
+                        "label": ["Inter"],
+                        "montserrat": ["Montserrat"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { background-color: #131313; font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(28, 27, 27, 0.7);
+            backdrop-filter: blur(20px);
+        }
+        .editorial-gradient {
+            background: linear-gradient(180deg, rgba(138, 43, 226, 0.15) 0%, rgba(19, 19, 19, 0) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-stone-950/60 backdrop-blur-xl docked full-width top-0 sticky z-50 shadow-[0_24_48px_-12px_rgba(138,43,226,0.12)]">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="text-violet-600 dark:text-violet-400 hover:bg-stone-800/50 transition-all p-2 rounded-full scale-95 active:duration-150">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-2xl font-black tracking-tighter text-stone-100 dark:text-stone-100 font-['Epilogue']">Vivid Midnight</h1>
+</div>
+<div class="flex items-center gap-2">
+<nav class="hidden md:flex items-center gap-8 mr-8">
+<a class="text-violet-400 font-bold font-['Epilogue'] tracking-tight" href="#">New Arrivals</a>
+<a class="text-stone-400 font-['Epilogue'] tracking-tight hover:text-stone-100 transition-all" href="#">Collections</a>
+<a class="text-stone-400 font-['Epilogue'] tracking-tight hover:text-stone-100 transition-all" href="#">Lookbook</a>
+</nav>
+<button class="text-violet-600 dark:text-violet-400 hover:bg-stone-800/50 transition-all p-2 rounded-full scale-95 active:duration-150">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</div>
+</header>
+<main class="min-h-screen pb-32">
+<!-- Hero Editorial Header -->
+<section class="editorial-gradient px-6 pt-12 pb-8">
+<div class="max-w-7xl mx-auto">
+<span class="text-primary font-bold tracking-[0.3em] text-[10px] uppercase mb-2 block">The Autumn Curation</span>
+<h2 class="text-5xl md:text-7xl font-black tracking-tighter font-headline mb-6 max-w-2xl leading-[0.9]">ESSENTIAL NOIR PIECES.</h2>
+<!-- Filter & Sort Bar -->
+<div class="flex flex-wrap items-center justify-between gap-4 mt-12 py-6 border-y border-outline-variant/20">
+<div class="flex items-center gap-6">
+<button class="flex items-center gap-2 text-on-surface font-montserrat font-medium text-sm hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">tune</span>
+                            Filter &amp; Sort
+                        </button>
+<span class="text-outline-variant text-sm font-montserrat">Showing 24 Items</span>
+</div>
+<div class="flex gap-4">
+<button class="px-4 py-1.5 rounded-full bg-surface-container-high text-xs font-montserrat font-semibold hover:bg-primary hover:text-on-primary transition-all">All</button>
+<button class="px-4 py-1.5 rounded-full text-xs font-montserrat font-semibold text-outline hover:text-on-surface transition-all">Dresses</button>
+<button class="px-4 py-1.5 rounded-full text-xs font-montserrat font-semibold text-outline hover:text-on-surface transition-all">Outerwear</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="max-w-7xl mx-auto px-4 md:px-6 mt-8">
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-12 md:gap-x-8 md:gap-y-16">
+<!-- Product Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden rounded-3xl bg-surface-container-low mb-4">
+<img alt="Luxury silk dress" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Ethereal fashion portrait of a model in a flowing black silk gown against a dark architectural concrete background with dramatic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBY_eY6DFRdWXHKyW-lJ70Pw69z70rXhDGwuZMu96JyVbPKAFGs0wlQAKETliTfVpgO33KJ0JZ3R5ig0THaj-pyEPLtgsejF0X7ejZrzpZfTAelC-C3OXczPwf5J1k7Wru1mTzzjXdObt2Dic7kDMHkUTv0t_K-2uQqsgAAQwBjWq1NFzqV-kZ2wIlPDbkmKXrFevBnvTm7MWMZrmr6audwaePExZjXcbwzdWkHBD5lEXjDG1I0t8aBRlCxWgveKRSezM4N0juLqTM"/>
+<div class="absolute top-4 right-4 bg-stone-950/40 backdrop-blur-md p-2 rounded-full text-on-surface opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<p class="font-montserrat text-xs text-primary font-bold tracking-widest uppercase mb-1">Vivid Signature</p>
+<h3 class="font-montserrat text-sm md:text-base font-semibold text-on-surface">Midnight Silk Slip</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[12px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-outline font-medium font-montserrat">4.9 (124)</span>
+</div>
+</div>
+<p class="font-montserrat font-bold text-sm text-on-surface">LKR 42,500</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden rounded-3xl bg-surface-container-low mb-4">
+<img alt="Structured blazer" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close-up of a high-end black structured blazer on a mannequin, highlighting the premium texture and sharp tailoring with moody lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPezUscGM4HHoNronUbK-6oLfAiZ-5r3SJnYBI3T4-vOoUtlCO6qBZc3N2UU3R99Hy26RLJpyaA7W7DgsKWSwCpoqH5yUMTQUC47UMwFX5EopJ6si49tlcFBMiwOoVjG7m7iabJFcATf1GJVNjvQ95hpGkKd2noPE9RHpxNtL6xB3RmaF8O9VvQHWuboFOfAE4L2W5AOL5p_Yb3xIm0iFGBgngmosMnsh3l5IPdwyHTAObgrRkRvhHePVHaOZqyY68sJUGBVMbnZ0"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<p class="font-montserrat text-xs text-primary font-bold tracking-widest uppercase mb-1">Tailored</p>
+<h3 class="font-montserrat text-sm md:text-base font-semibold text-on-surface">Noir Wool Blazer</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[12px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-outline font-medium font-montserrat">4.8 (89)</span>
+</div>
+</div>
+<p class="font-montserrat font-bold text-sm text-on-surface">LKR 89,000</p>
+</div>
+</div>
+<!-- Product Card 3 (Asymmetric tall) -->
+<div class="group cursor-pointer md:row-span-2">
+<div class="relative h-full overflow-hidden rounded-3xl bg-surface-container-low mb-4">
+<img alt="Avant-garde silhouette" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Editorial fashion shot of a woman in an avant-garde black oversized coat and boots, walking through a minimalist dark hallway" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAL0kUTe-hRuzKWz8NiC5NV-3WCoTb3_VECPO3Uud8TNPg3vEKGHZkGum0oabi9NvdBPsAP3HdUWHaf_gVcXgTwNbkQqZ25MuRRNOVd_rvqlgVtHvhGefyrs6dgF_oDvr3phfbzx_z-48cFtI_3DlDXVRpmVbkD3MIBvDj9eX5xBartaBpMWZO5sYvFRHMZYzqQG1i36fCZS__e-1dORg8VSPvFRcpq3VVhI2JYkinxhk5dZdrkCXnZ5MHl2fLVoZG1X9tBwzW-R80"/>
+<div class="absolute bottom-6 left-6 right-6 p-6 bg-stone-950/60 backdrop-blur-xl rounded-2xl transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all">
+<p class="font-montserrat text-[10px] text-primary font-bold uppercase tracking-widest mb-1">Limited Edition</p>
+<h3 class="font-montserrat text-lg font-bold mb-2">Architectural Overcoat</h3>
+<p class="font-montserrat font-bold text-sm">LKR 154,000</p>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden rounded-3xl bg-surface-container-low mb-4">
+<img alt="Luxury handbag" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="High-fashion studio shot of a sleek black leather handbag with violet accents placed on a polished dark obsidian surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRz5jNTjBwDrTN2cMeSX30ROKzX-DtlemChxAw7ZmKoDMTN70lIS_rsuYVhrJ4p7LbLfoqz9nppjC6ZmhcQL6ndN-QewskuRx2asx77U9rdHbip2k_tSe-KhKqPD6Cs4iVTkJ71YUCMfv3f9-vpDDkr5gJciRRO35vZ_8A8D73bvEUAz11oc9dYYHRW8k2uHk0xvr9jd0SXOq1rFeu9nhVapowLl86Orbm4eFuC7RkjX6kTiKg-6a_dAUfECfjg9Fgj2gUQDw8e0Y"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<p class="font-montserrat text-xs text-primary font-bold tracking-widest uppercase mb-1">Accessories</p>
+<h3 class="font-montserrat text-sm md:text-base font-semibold text-on-surface">Obsidian Clutch</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[12px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-outline font-medium font-montserrat">5.0 (42)</span>
+</div>
+</div>
+<p class="font-montserrat font-bold text-sm text-on-surface">LKR 65,000</p>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden rounded-3xl bg-surface-container-low mb-4">
+<img alt="Fashion accessory" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Model wearing large geometric silver earrings with dark hair pulled back, lit by a single dramatic violet neon light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1WgzZH3DfXDTcn7biNFNRffoYxZb9YhWCDdl_61DNkfeYOi6TWDmbKnOaKU2IQuQC8FezK_gXE_HschcBcyupgStCZ354SrOH8vzEvNwqWWesrzC7vjhEkb1uNsVZ8AdhUfkSdsD3Fi7lQ6wwDCwc_t9ByoqP7L0q_VB53_68tvlvQUht3gOd3eT0U5ew8bf16EcSxBWFICt_mpwn75gqzzEeRuRkjeQUcsDL6Bn4oIZQfzrgj4Jh4-y2sSeYwwT-7bGAZWIqtkQ"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<p class="font-montserrat text-xs text-primary font-bold tracking-widest uppercase mb-1">Jewelry</p>
+<h3 class="font-montserrat text-sm md:text-base font-semibold text-on-surface">Lunar Silver Hoops</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[12px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-outline font-medium font-montserrat">4.7 (61)</span>
+</div>
+</div>
+<p class="font-montserrat font-bold text-sm text-on-surface">LKR 18,500</p>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden rounded-3xl bg-surface-container-low mb-4">
+<img alt="Satin dress" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close-up details of pleated black satin fabric catching soft studio lights, draped elegantly" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFXYvOpJNkRX4kKgrAmjd5Kbu7LymaisCIkpkvyHIULSKJertN29LiJys37tqbUf216DFWC1FbbNHT-MU-LipiMIvI235kmiB9WXDtnjLoQUipJMUe-_MRUZZ8EiCSHUmI_C5t_-aRNL8LsZCNe9JnkZVkabg5nzY5vt8sM-9Ouvg4y3FYw7jBV8aYJhwdimDku75FdznnFCv8pGoC6o3MMZIitswi1dMtHDJztDC-QHVDNa9UOQIO_nVpVOm00LfA98UkUH0tr30"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<p class="font-montserrat text-xs text-primary font-bold tracking-widest uppercase mb-1">Occasion</p>
+<h3 class="font-montserrat text-sm md:text-base font-semibold text-on-surface">Eclipse Pleated Dress</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[12px] text-tertiary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-outline font-medium font-montserrat">4.9 (15)</span>
+</div>
+</div>
+<p class="font-montserrat font-bold text-sm text-on-surface">LKR 54,000</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-0 w-full z-50 flex justify-around items-center px-4">
+<div class="bg-stone-800/70 backdrop-blur-2xl fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] md:w-[400px] rounded-3xl overflow-hidden shadow-[0px_24px_48px_-12px_rgba(138,43,226,0.15)] flex justify-around items-center px-6 py-4">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center justify-center text-violet-400 relative after:content-[''] after:absolute after:bottom-[-4px] after:w-1 after:h-1 after:bg-violet-400 after:rounded-full hover:text-stone-100 transition-colors tap-highlight-none active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Epilogue'] text-[10px] uppercase tracking-widest">Home</span>
+</a>
+<!-- Cart -->
+<a class="flex flex-col items-center justify-center text-stone-500 hover:text-stone-100 transition-colors tap-highlight-none active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1">shopping_bag</span>
+<span class="font-['Epilogue'] text-[10px] uppercase tracking-widest">Cart</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-stone-500 hover:text-stone-100 transition-colors tap-highlight-none active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-['Epilogue'] text-[10px] uppercase tracking-widest">Profile</span>
+</a>
+</div>
+</nav>
+<!-- Floating Action Glow (Ambient decorative element) -->
+<div class="fixed top-1/4 -right-32 w-96 h-96 bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="fixed bottom-1/4 -left-32 w-96 h-96 bg-secondary/5 rounded-full blur-[100px] pointer-events-none"></div>
+</body></html>
